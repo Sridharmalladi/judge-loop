@@ -1,14 +1,6 @@
-<div align="center">
-
 # Judge Loop
 
-**A live arena for improving answers through model feedback.**
-
-[Open the demo](https://judge-loop.netlify.app/)
-
-</div>
-
-One model drafts an answer, another scores it, and the loop continues until the score stops improving. Watch each round arrive live and inspect how the response changes.
+An interactive demo for improving an answer with model feedback. Try a prompt, compare revisions, and see what changed between rounds. [Open the demo](https://judge-loop.netlify.app/).
 
 ## Modes
 
